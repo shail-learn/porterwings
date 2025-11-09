@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Boston";
+  src: url(../app/fonts/BostonThin.otf) format("opentype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Boston";
+  src: url(../app/fonts/BostonRegular.otf) format("opentype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Boston";
+  src: url(../app/fonts/BostonSemiBold.otf) format("opentype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Boston";
+  src: url(../app/fonts/BostonBold.otf) format("opentype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Boston";
+  src: url(../app/fonts/BostonBlack.otf) format("opentype");
+  font-weight: 800;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary-font: "Boston";
+}
+
+body,
+.font1 {
+  font-family: var(--primary-font);
+}
+
+
+.black_arrow .swiper-navigation-icon path {
+  fill: #000;
+}
+
+.black_arrow .swiper-pagination-bullet {
+  background: #000 !important;
+}
+
+.swiper .swiper-button-next,
+.swiper .swiper-button-prev {
+  width: 1rem;
+}
+
+body .outer_arrow {
+  padding-left: 0.6rem;
+  padding-right: 0.6rem;
+}
+
+.home_banner {
+  background-image: url(./images/home/dots.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+.slider_3d .swiper-slide-next .card_testi {
+  background: #FFF0E8;
+}
+
+@media (max-width:767px) {
+  .slider_3d .swiper-slide .card_testi {
+    background: #FFF0E8;
+  }
+}
