@@ -60,6 +60,11 @@ body .outer_arrow {
   padding-right: 0.6rem;
 }
 
+.icon_circle {
+  height: 100px;
+  width: 100px;
+}
+
 .home_banner {
   background-image: url(./images/home/dots.svg);
   background-position: center;
@@ -70,6 +75,8 @@ body .outer_arrow {
 .slider_3d .swiper-slide-next .card_testi {
   background: #FFF0E8;
 }
+
+
 
 @media (max-width:767px) {
   .slider_3d .swiper-slide .card_testi {

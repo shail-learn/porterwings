@@ -176,7 +176,7 @@ export const Faq = () => {
     return (
         <>
             <section className='pb-6 md:pb-10 md:w-[60%] mx-auto '>
-                <Faqs faqData={faqData} />
+                <Faqs faqData={faqData} heading={`Frequently <b>Asked Questions</b>`} subtitle={`Here are some common questions about Porterwings.`} />
             </section>
         </>
     )

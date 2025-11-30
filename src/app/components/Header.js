@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FiShoppingCart, FiSearch, FiMenu, FiX } from "react-icons/fi";
 import { PiSignInFill } from "react-icons/pi";
+import { usePathname } from "next/navigation";
 
 import logo from "@/app/images/logo.webp"
 
@@ -18,6 +19,8 @@ const menuItems = [
 
 export default function Header() {
     const [sidebarOpen, setSidebarOpen] = useState(false);
+    const pathname = usePathname();
+
 
     return (
         <header className="w-full bg-white shadow-sm sticky top-0 z-50">
@@ -35,7 +38,16 @@ export default function Header() {
 
                 <nav className="hidden md:flex space-x-8 text-sm md:text-base items-center font-medium text-[#696969]">
                     {menuItems.map((item, idx) => (
-                        <Link key={idx} href={item.url} className="hover:text-[#1c4164] font-medium">
+                        <Link
+                            key={idx}
+                            href={item.url}
+                            className={`relative font-medium transition-all duration-200
+                         ${pathname === item.url
+                                    ? "text-[#E96421] "
+                                    : "text-[#696969] hover:text-[#1c4164]"
+                                }`
+                            }
+                        >
                             {item.name}
                         </Link>
                     ))}
@@ -89,10 +101,17 @@ export default function Header() {
                             key={idx}
                             href={item.url}
                             onClick={() => setSidebarOpen(false)}
-                            className="hover:text-[#567f08]"
+                            className={`relative font-medium transition-all duration-200
+                     ${pathname === item.url
+                                    ? "text-[#E96421] "
+                                    : "text-[#696969] hover:text-[#1c4164]"
+                                }`
+                            }
                         >
                             {item.name}
                         </Link>
+
+
                     ))}
                 </nav>
             </div>

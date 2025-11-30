@@ -38,7 +38,7 @@ const CollapsibleSection = ({ title, children, isOpen, onToggle }) => {
 };
 
 // ✅ Wellness FAQ Component (Parent)
-const Faqs = ({ faqData }) => {
+const Faqs = ({ faqData, heading, subtitle }) => {
     const [activeIndex, setActiveIndex] = useState(null);
 
     const handleToggle = (index) => {
@@ -48,10 +48,9 @@ const Faqs = ({ faqData }) => {
 
     return (
         <section className="max-w-7xl mx-auto px-5 2xl:px-0  relative">
-            <h2 className="text-center text-[#1D426C] text-3xl md:text-4xl">Frequently <b>Asked Questions</b>
+            <h2 className="text-center text-[#1D426C] text-3xl md:text-4xl" dangerouslySetInnerHTML={{ __html: heading }} />
 
-            </h2>
-            <p className="text-[#666666] mt-3 max-w-2xl mx-auto text-[17px] text-center pt-4 mb-8">Here are some common questions about Porterwings.</p>
+            <p className="text-[#666666] mt-3 max-w-2xl mx-auto text-[15px] md:text-[17px] text-center pt-4 mb-8" dangerouslySetInnerHTML={{ __html: subtitle }} />
 
             {faqData.map((item, index) => (
                 <CollapsibleSection
